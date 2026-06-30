@@ -1,0 +1,14 @@
+﻿<table>
+    <tr>
+        <th>Player</th>
+        <th>Score</th>
+    </tr>
+
+    @foreach (var player in Model)
+    {
+        <tr>
+            <td>@player.Playername</td>
+            <td>@player.Score</td>
+        </tr>
+    }
+</table>
